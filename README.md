@@ -1,66 +1,56 @@
-# Party Games Hub
+<div align="center">
 
-A collection of party games built with React + TypeScript + Vite. Most of the code in this project was written with the assistance of Cursor AI.
+<img src="public/partyjs.svg" width="72" alt="PartyJS logo" />
 
-🎮 **Live Demo**: [https://winzipsdo.github.io/partyjs/](https://winzipsdo.github.io/partyjs/)
+# PartyJS
 
-## Features
+**One phone, a table of friends, ten party games. No app, no sign-up.**
 
-- 🎲 Dice Rolling
-- 🔫 Russian Roulette
-- 🃏 Liar Card
-- 🦷 Crocodile Dentist
-- 🎨 Color Memory Quest
-- 🎯 More games coming soon...
+Open the link, pass the phone around, and play.
 
-## Tech Stack
+[**▶ Play now: winzipsdo.github.io/partyjs**](https://winzipsdo.github.io/partyjs/)
 
-- [React 18](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Shadcn UI](https://ui.shadcn.com/)
-- [Tanstack Table](https://tanstack.com/table)
-- [Tanstack Router](https://tanstack.com/router)
-- [Zustand](https://zustand-demo.pmnd.rs/)
+</div>
 
-## Getting Started
+<p align="center">
+  <img src=".github/screenshots/home.jpg" width="200" alt="Game picker" />
+  <img src=".github/screenshots/crocodile-dentist.jpg" width="200" alt="Crocodile Dentist" />
+  <img src=".github/screenshots/russian-roulette.jpg" width="200" alt="Russian Roulette" />
+  <img src=".github/screenshots/othello.jpg" width="200" alt="Othello" />
+</p>
 
-1. Clone the repository
+## The games
+
+| | Game | What it's for |
+|---|---|---|
+| 🎲 | [Dice Roll](https://winzipsdo.github.io/partyjs/dice-roll/) | Forgot the dice? Tap to roll, with history and stats. |
+| 🔫 | [Russian Roulette](https://winzipsdo.github.io/partyjs/russian-roulette/) | Six chambers, one bullet. Pass the phone and pull the trigger. |
+| 🃏 | [Liar Card](https://winzipsdo.github.io/partyjs/liar-card/) | Draw a card in secret and bluff your way through. |
+| 🦷 | [Crocodile Dentist](https://winzipsdo.github.io/partyjs/crocodile-dentist/) | Press the teeth one by one. One of them bites. |
+| 🎨 | [Color Memory](https://winzipsdo.github.io/partyjs/color-memory-quest/) | Two players race to flip the right colors. |
+| ⚫ | [Gomoku](https://winzipsdo.github.io/partyjs/gomoku/) | Five in a row, two players on one screen. |
+| ⚪ | [Othello](https://winzipsdo.github.io/partyjs/othello/) | Flip to conquer, with undo and game history. |
+| 🔢 | [Schulte Table](https://winzipsdo.github.io/partyjs/schulte-table/) | Find 1 to 25 as fast as you can. |
+| ⚔️ | [Schulte Battle](https://winzipsdo.github.io/partyjs/schulte-battle/) | Head-to-head Schulte with a 30-second life clock and power-ups. |
+| 🧘 | [Kegel Trainer](https://winzipsdo.github.io/partyjs/kegel-trainer/) | A daily follow-along timer. Not a party game, but it lives here too. |
+
+Everything runs in the browser and works on phones and desktops.
+
+## Run it locally
 
 ```bash
 git clone https://github.com/winzipsdo/partyjs.git
-```
-
-2. Install dependencies
-
-First, make sure you have pnpm installed. If not, you can install it via npm:
-
-```bash
-npm install -g pnpm
-```
-
-Then install project dependencies:
-
-```bash
+cd partyjs
 pnpm install
+pnpm dev
 ```
 
-3. Start the development server
+`pnpm build` writes the static site to `docs/`, which GitHub Pages serves. Each game gets its own prerendered HTML page and an entry in the sitemap.
 
-```bash
-pnpm start
-```
+## Built with
 
-## Contributing
-
-Contributions are welcome! Feel free to open issues and submit pull requests.
-
-## Acknowledgements
-
-- This project was primarily developed using [Cursor](https://cursor.sh/), an AI-powered code editor
-- Built with [Vite](https://vitejs.dev/) + [React](https://reactjs.org/)
+React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Router, Zustand and PixiJS. Most of the code was written with AI pair-programming (Cursor and Claude Code).
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+[MIT](LICENSE)
